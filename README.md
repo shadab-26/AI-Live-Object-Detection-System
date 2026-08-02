@@ -122,7 +122,7 @@ AI_Object_Detection/
 Clone the repository:
 
 ```bash
-git clone https://github.com/shadab-26/AI-Live-Object-Detection-System.git
+git clone https://github.com/shadab-26/AI-Live-Object-Detection-System
 ```
 
 Move into the project folder:
